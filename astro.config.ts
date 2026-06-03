@@ -71,6 +71,14 @@ export default defineConfig({
   ],
 
   image: {
+    // The vendor integration sets trailingSlash:'always' from config.yaml, which makes
+    // Astro register /_image with pattern ^/_image/$ (requires trailing slash). The image
+    // service generates /_image?href=... (no slash) by default, causing dev-mode 404s.
+    // Setting the endpoint route to /_image/ makes the service generate /_image/?href=...
+    // URLs that match the pattern.
+    endpoint: {
+      route: '/_image/',
+    },
     // Astro's default Sharp service handles local images.
     //
     // Most remote CDN images (Unsplash, Cloudinary, Imgix…) are routed by
