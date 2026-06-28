@@ -13,7 +13,7 @@
     { "date": "2026-06-07", "cancelled": false },
     { "date": "2026-06-14", "cancelled": false },
     { "date": "2026-06-21", "cancelled": false },
-    { "date": "2026-06-28", "cancelled": false },
+    { "date": "2026-06-28", "cancelled": true },
     { "date": "2026-07-05", "cancelled": false },
     { "date": "2026-07-12", "cancelled": false },
     { "date": "2026-07-19", "cancelled": false },
