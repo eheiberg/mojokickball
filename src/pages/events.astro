@@ -22,7 +22,7 @@ const defaultMetaJson = JSON.stringify({
 <Layout metadata={metadata}>
   <HeroText
     tagline={`${season} Season`}
-    title="All Events"
+    title="Upcoming Events"
     subtitle={`Every Sunday · 1:00 PM – 3:00 PM CDT · ${location}`}
   />
 
@@ -74,17 +74,17 @@ const defaultMetaJson = JSON.stringify({
     return new Date(dateStr + 'T15:00:00-05:00') < now;
   }
 
-  function isNext(e, index) {
-    // The first non-past event
-    const firstFutureIndex = events.findIndex((ev) => !isPast(ev.date));
-    return index === firstFutureIndex;
+  function isNext(index) {
+    return index === 0;
   }
 
+  const upcomingEvents = events.filter((e) => !isPast(e.date));
+
   const list = document.getElementById('events-list');
-  list.innerHTML = events
+  list.innerHTML = upcomingEvents
     .map((e, i) => {
       const past = isPast(e.date);
-      const next = isNext(e, i);
+      const next = isNext(i);
       const cancelled = e.cancelled;
       const tourney = e.isTourney;
       const special = e.isSpecial;
