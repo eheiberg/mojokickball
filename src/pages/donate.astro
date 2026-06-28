@@ -4,6 +4,7 @@ import Hero from '~/components/widgets/Hero.astro';
 import Features2 from '~/components/widgets/Features2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import PayPalDonateButton from '~/components/ui/PayPalDonateButton.astro';
+import { EVENTS_URL } from '~/data/site';
 
 const metadata = {
   title: 'Donate',
@@ -70,7 +71,8 @@ const metadata = {
       {
         variant: 'primary',
         text: 'See the Schedule',
-        href: '/events',
+        href: EVENTS_URL,
+        target: '_blank',
         icon: 'tabler:calendar',
       },
     ]}

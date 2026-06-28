@@ -5,6 +5,7 @@ import Features2 from '~/components/widgets/Features2.astro';
 import Steps from '~/components/widgets/Steps.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import mojoCup from '~/assets/images/the_mojo_cup.avif';
+import { EVENTS_URL } from '~/data/site';
 
 const metadata = {
   title: 'The Great Mojo Tourney',
@@ -119,7 +120,8 @@ const registrationUrl: string | null = null;
       {
         variant: 'primary',
         text: 'Join a Regular Game First',
-        href: '/events',
+        href: EVENTS_URL,
+        target: '_blank',
       },
       {
         text: 'Learn the Rules',

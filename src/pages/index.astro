@@ -4,7 +4,7 @@ import Hero from '~/components/widgets/Hero.astro';
 import Features from '~/components/widgets/Features.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import NextEvent from '~/components/widgets/NextEvent.astro';
-import { YOUTUBE_TUTORIAL_ID } from '~/data/site';
+import { YOUTUBE_TUTORIAL_ID, EVENTS_URL } from '~/data/site';
 import groupPhoto from '~/assets/images/group_photo.avif';
 import mojoLogo from '~/assets/images/mojo_logo.png';
 import Image from '~/components/common/Image.astro';
@@ -26,7 +26,7 @@ const metadata = {
         href: '/tutorial',
         icon: 'tabler:ball-football',
       },
-      { text: 'See Events', href: '/events' },
+      { text: 'See Events', href: EVENTS_URL, target: '_blank' },
     ]}
   >
     <Fragment slot="title">
@@ -122,7 +122,8 @@ const metadata = {
       {
         variant: 'primary',
         text: 'See the Schedule',
-        href: '/events',
+        href: EVENTS_URL,
+        target: '_blank',
         icon: 'tabler:calendar',
       },
       {

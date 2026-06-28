@@ -6,7 +6,7 @@ import Features2 from '~/components/widgets/Features2.astro';
 import Steps from '~/components/widgets/Steps.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import Note from '~/components/widgets/Note.astro';
-import { YOUTUBE_TUTORIAL_ID } from '~/data/site';
+import { YOUTUBE_TUTORIAL_ID, EVENTS_URL } from '~/data/site';
 import pitcherWithBalls from '~/assets/images/pitcher_with_balls.jpg';
 
 const metadata = {
@@ -155,7 +155,8 @@ const metadata = {
       {
         variant: 'primary',
         text: 'See Upcoming Events',
-        href: '/events',
+        href: EVENTS_URL,
+        target: '_blank',
         icon: 'tabler:calendar',
       },
     ]}
