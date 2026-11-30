@@ -2,6 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import seasonData from '~/data/events/2026.json';
+import { FACEBOOK_GROUP_URL } from '~/data/site';
 
 const metadata = {
   title: '2026 Season Events',
@@ -43,7 +44,7 @@ const defaultMetaJson = JSON.stringify({
 
     <p class="text-center mt-8 text-sm text-gray-400">
       Rain-out updates are posted to the
-      <a href="https://www.facebook.com/groups/mojokickball" target="_blank" rel="noopener noreferrer" class="underline text-blue-600">Facebook group</a>.
+      <a href={FACEBOOK_GROUP_URL} target="_blank" rel="noopener noreferrer" class="underline text-blue-600">Facebook group</a>.
     </p>
   </section>
 </Layout>

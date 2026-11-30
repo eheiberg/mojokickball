@@ -1,6 +1,6 @@
 ---
 import seasonData from '~/data/events/2026.json';
-import { EVENTS_URL } from '~/data/site';
+import { EVENTS_URL, FACEBOOK_GROUP_URL } from '~/data/site';
 
 const eventsJson = JSON.stringify(seasonData.events);
 const defaultMeta = {
@@ -83,7 +83,7 @@ const defaultMetaJson = JSON.stringify(defaultMeta);
       <p class="text-gray-500 mt-2 text-sm">
         Check the
         <a
-          href="https://www.facebook.com/groups/mojokickball"
+          href={FACEBOOK_GROUP_URL}
           target="_blank"
           rel="noopener noreferrer"
           class="underline text-blue-600 hover:text-blue-700"

@@ -1,5 +1,5 @@
 import { getPermalink, getAsset } from './utils/permalinks';
-import { EVENTS_URL } from './data/site';
+import { EVENTS_URL, FACEBOOK_GROUP_URL } from './data/site';
 
 export const headerData = {
   links: [
@@ -37,15 +37,13 @@ export const footerData = {
     {
       title: 'Connect',
       links: [
-        { text: 'Facebook Group', href: 'https://www.facebook.com/groups/mojokickball', target: '_blank' },
-        { text: 'YouTube Channel', href: 'https://www.youtube.com/@chicocarlucci3885', target: '_blank' },
+        { text: 'Facebook Group', href: FACEBOOK_GROUP_URL, target: '_blank' },
       ],
     },
   ],
   secondaryLinks: [],
   socialLinks: [
-    { ariaLabel: 'Facebook', icon: 'tabler:brand-facebook', href: 'https://www.facebook.com/groups/mojokickball' },
-    { ariaLabel: 'YouTube', icon: 'tabler:brand-youtube', href: 'https://www.youtube.com/@chicocarlucci3885' },
+    { ariaLabel: 'Facebook', icon: 'tabler:brand-facebook', href: FACEBOOK_GROUP_URL },
   ],
   footNote: `
     <span>MojoKickball &copy; ${new Date().getFullYear()} · Kenwood Park, Minneapolis, MN</span>

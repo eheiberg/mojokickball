@@ -2,7 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import Features2 from '~/components/widgets/Features2.astro';
-import { WEB3FORMS_ACCESS_KEY } from '~/data/site';
+import { WEB3FORMS_ACCESS_KEY, FACEBOOK_GROUP_URL, YOUTUBE_TUTORIAL_URL } from '~/data/site';
 
 const metadata = {
   title: 'Contact',
@@ -107,16 +107,19 @@ const metadata = {
         title: 'Facebook Group',
         description: 'Join the Facebook group for game updates, cancellations, and community conversations.',
         icon: 'tabler:brand-facebook',
+        callToAction: { text: 'Join the group', href: FACEBOOK_GROUP_URL, target: '_blank', icon: 'tabler:external-link' },
       },
       {
-        title: 'YouTube',
-        description: 'Watch the tutorial video and other Mojo content on our YouTube channel.',
+        title: 'Watch the tutorial',
+        description: 'New to Mojo? This short video walks through how the game works.',
         icon: 'tabler:brand-youtube',
+        callToAction: { text: 'Watch on YouTube', href: YOUTUBE_TUTORIAL_URL, target: '_blank', icon: 'tabler:external-link' },
       },
       {
         title: 'Just show up',
         description: 'No appointment needed — come to Kenwood Park Field #2 any Sunday at 1pm and join the game.',
         icon: 'tabler:map-pin',
+        callToAction: { text: 'Get directions', href: 'https://www.google.com/maps/search/?api=1&query=Kenwood+Park+Minneapolis+MN', target: '_blank', icon: 'tabler:external-link' },
       },
     ]}
   />
