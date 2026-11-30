@@ -46,6 +46,6 @@ export const footerData = {
     { ariaLabel: 'Facebook', icon: 'tabler:brand-facebook', href: FACEBOOK_GROUP_URL },
   ],
   footNote: `
-    <span>MojoKickball &copy; ${new Date().getFullYear()} · Kenwood Park, Minneapolis, MN</span>
+    <span>MojoKickball &copy; ${new Date().getFullYear()} · Minneapolis, MN</span>
   `,
 };
